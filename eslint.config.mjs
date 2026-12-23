@@ -6,12 +6,13 @@ import next from "@next/eslint-plugin-next";
 export default defineConfig([
   globalIgnores([
     ".next/**",
+    "studio/dist/**",
     "next-env.d.ts",
     "playwright-report/**",
     "test-results/**",
   ]),
   {
-    files: ["**/*.ts", "**/*.tsx"],
+    files: ["**/*.ts", "**/*.tsx", "**/*.mts"],
     extends: [js.configs.recommended, ...ts.configs.recommended],
     plugins: { "react-hooks": hooks, "@next/next": next },
     rules: {

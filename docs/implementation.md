@@ -1,6 +1,6 @@
-# Commonlight implementation and privacy reference
+# Server edition: implementation and privacy reference
 
-[Back to the README](../README.md) · [Run and host Commonlight](hosting.md)
+[Back to the README](../README.md) · [Run and host Commonlight](hosting.md) · [In-browser studio](studio.md)
 
 ## Processing
 
